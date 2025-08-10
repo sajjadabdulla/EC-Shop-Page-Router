@@ -1,8 +1,8 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
-  reactStrictMode: true,
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  images: {
+    domains: ['cdn.dummyjson.com'],  // ഇവിടെ നിങ്ങളുടെ remote image hostname ചേർക്കുക
+  },
 };
 
 export default nextConfig;
