@@ -9,10 +9,10 @@ const CommentCard = ({
   reviewerEmail,
 }: CommentCardProps) => {
   return (
-    <div className="w-full flex-1 p-4 rounded-2xl shadow-md border border-[var(--border)] bg-[var(--card-background)]">
+    <div className="w-full flex-1 p-4 rounded-2xl shadow-md border border-[var(--border)] bg-amber-50">
       {/* Header */}
       <div className="flex justify-between items-center mb-2">
-        <h3 className="text-lg font-semibold text-[var(--foreground)]">{reviewerName}</h3>
+        <h3 className="text-lg font-semibold text-black ">{reviewerName}</h3>
         <span className="text-sm text-gray-500">{date}</span>
       </div>
 
@@ -28,7 +28,7 @@ const CommentCard = ({
       </div>
 
       {/* Comment */}
-      <p className="text-[var(--foreground)] text-base italic">{comment}</p>
+      <p className="text-gray-600 text-base italic">{comment}</p>
     </div>
   );
 };

@@ -20,7 +20,7 @@ export default function Carousel() {
   }, []);
 
   return (
-    <div className="w-full  mx-auto overflow-hidden shadow-lg relative h-40">
+    <div className="w-full  mx-auto overflow-hidden  relative h-40">
       {title.map((title, idx) => (
         <div
           key={idx}
@@ -30,7 +30,7 @@ export default function Carousel() {
         >
           
           <div className="absolute inset-0  bg-opacity-30 flex items-center justify-center pl-4">
-            <h2 className="text-white text-3xl font-bold shadow-lg text-center">
+            <h2 className="text-black text-3xl font-bold shadow-lg text-center">
               {title.caption}
             </h2>
           </div>

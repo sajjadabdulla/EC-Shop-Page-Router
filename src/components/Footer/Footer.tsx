@@ -5,18 +5,18 @@ import { FaFacebook, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-800 text-gray-300 py-10">
+    <footer className="bg-amber-100 text-gray-950 py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
         
         <div>
-          <h3 className="text-white text-2xl font-bold mb-4">EC SHOP</h3>
+          <h3 className="text-black text-2xl font-bold mb-4">EC SHOP</h3>
           <p className="text-sm">
             The best online store for all your needs. Quality products at the best prices.
           </p>
         </div>
 
         <div className="hidden sm:block">
-          <h4 className="text-white font-semibold mb-3">Quick Links</h4>
+          <h4 className="text-black font-semibold mb-3">Quick Links</h4>
           <ul className="space-y-2 text-sm">
             <li><Link href="/" className="hover:underline">Home</Link></li>
             <li><Link href="/products" className="hover:underline">Shop</Link></li>
@@ -26,7 +26,7 @@ export default function Footer() {
         </div>
 
         <div className="hidden sm:block">
-          <h4 className="text-white font-semibold mb-3">Customer Service</h4>
+          <h4 className="text-black font-semibold mb-3">Customer Service</h4>
           <ul className="space-y-2 text-sm">
             <li><Link href="/faq" className="hover:underline">FAQ</Link></li>
             <li><Link href="/returns" className="hover:underline">Returns</Link></li>
@@ -36,7 +36,7 @@ export default function Footer() {
         </div>
 
         <div className="hidden sm:block">
-          <h4 className="text-white font-semibold mb-3">Follow Us</h4>
+          <h4 className="text-black font-semibold mb-3">Follow Us</h4>
           <div className="flex space-x-4 text-xl">
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
               <FaFacebook className="hover:text-white" />

@@ -12,11 +12,11 @@ export default function Part(){
       return () => clearTimeout(timer);
     }, []);
   return (
-    <section className="text-gray-400 body-font">
+    <section className="text-red-950 body-font">
       <div className="container px-5 py-10 mx-auto flex flex-wrap">
        <div className="flex w-full mb-20 flex-wrap">
         <h1
-          className={`sm:text-3xl text-2xl font-medium title-font text-white lg:w-1/3 lg:mb-0 mb-4 transition-all duration-1000 ease-out
+          className={`sm:text-3xl text-2xl font-medium title-font text-red-950 lg:w-1/3 lg:mb-0 mb-4 transition-all duration-1000 ease-out
        ${
          showTitle ? "translate-x-0 opacity-100" : "-translate-x-20 opacity-0"
        }`}

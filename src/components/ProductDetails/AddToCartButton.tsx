@@ -1,14 +1,13 @@
-
 import React from "react";
-import { useRouter } from "next/navigation";
 import { CartItem, Product } from "@/type/type";
+import { useState } from "react";
 
 type Props = {
   product: Product;
 };
 
-export default function AddToCartButton({ product}: Props) {
-  const router = useRouter();
+export default function AddToCartButton({ product }: Props) {
+  const [showToast, setShowToast] = useState(false);
 
   const handleAddToCart = () => {
     const existingCart: CartItem[] = JSON.parse(
@@ -27,16 +26,21 @@ export default function AddToCartButton({ product}: Props) {
     }
 
     localStorage.setItem("EC_cart", JSON.stringify(updatedCart));
-    alert(`${product.title} added to cart!`);
-    router.push("/cart");
+
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 2000); // Hide after 2s
   };
 
   return (
-    <button
-      className="inline-flex text-white bg-yellow-500 border-0 py-2 px-10 focus:outline-none hover:bg-indigo-600 rounded text-sm sm:text-lg md:text-sm lg:text-xl xl:text-xl"
-      onClick={handleAddToCart}
-    >
-      Add to Cart
-    </button>
+    <div>
+      <button onClick={handleAddToCart}>Add to Cart</button>
+      {showToast && (
+          <div className="fixed top-10 left-0 w-full flex justify-center  text-white text-center px-5  z-50">
+          <div className="w-150 text-center bg-green-500 py-4 rounded-lg opacity-70 h-full">
+            ✅ {product.title} added to cart!
+          </div>
+        </div>
+      )}
+    </div>
   );
 }

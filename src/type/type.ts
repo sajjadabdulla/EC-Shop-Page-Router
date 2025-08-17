@@ -34,7 +34,12 @@ export interface Product {
   availabilityStatus: string;
   reviews: Review[];
   tags: string[];
+  pros:proood;
 
+}
+interface proood{
+  title: string;
+  description: string;
 }
 
 export interface PrizeSectionProps {
@@ -67,5 +72,5 @@ export interface CommentCardProps {
 }
 
 export interface ProductDetailPageProps {
-  product: Product | null; // Product can be null if notFound is true
+  product: Product | null; 
 }

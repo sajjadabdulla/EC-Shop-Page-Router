@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Img from "../../../public/EC Logo.png";
+import Img from "../../../public/EC LogoNav.png";
 import { useState } from "react";
 import { Dialog, DialogPanel, PopoverGroup } from "@headlessui/react";
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
@@ -27,7 +27,7 @@ export default function Example() {
 
 
   return (
-    <header className="bg-red-950">
+    <header className=" sticky top-0  text-black  z-50 bg-white">
       <nav
         aria-label="Global"
         className="mx-auto h-20 flex max-w-7xl items-center justify-between  lg:px-8"
@@ -72,7 +72,7 @@ export default function Example() {
         className="lg:hidden"
       >
         <div className="fixed inset-0 z-50" />
-        <DialogPanel className="fixed inset-y-0 right-0 z-50 w-full max-w-[100vw] overflow-x-hidden bg-red-950 p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
+        <DialogPanel className="fixed inset-y-0 right-0 z-50 w-full max-w-[100vw] overflow-x-hidden bg-amber-100 p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10">
           <div className="flex items-center  justify-between">
             <Link href="/" className="-m-1.5 p-1.5 ">
               <span className="sr-only">Your Company</span>
@@ -86,45 +86,45 @@ export default function Example() {
               <span className="sr-only ">Close menu</span>
               <XMarkIcon
                 aria-hidden="true"
-                className="size-6 hover:bg-gray-900"
+                className="size-6 text-black hover:bg-white"
               />
             </button>
           </div>
-          <div className="mt-6 flow-root">
+          <div className="mt-6 text-black flow-root">
             <div className="-my-6 divide-y ">
               <div className="space-y-2 py-6">
                 <Link
                   href="/"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-gray-900"
+                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-white"
                 >
                   Home
                 </Link>
                 <Link
                   href="/products"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-gray-900"
+                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-white"
                 >
                   Products
                 </Link>
                 <Link
                   href="/about"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-gray-900"
+                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-white"
                 >
                   About
                 </Link>
                 <Link
                   href="/contact-us"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-gray-900"
+                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-white"
                 >
                   Contact
                 </Link>
                 <Link
                   href="/cart"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-gray-900"
+                  className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold  hover:bg-white"
                 >
                   Cart
                 </Link>
@@ -133,7 +133,7 @@ export default function Example() {
                 <Link
                   href="/login"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold  hover:bg-gray-900"
+                  className="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold  hover:bg-white"
                 >
                   Log in
                 </Link>

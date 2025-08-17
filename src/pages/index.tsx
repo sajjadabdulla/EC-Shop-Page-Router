@@ -6,7 +6,7 @@ import HomePagePart2 from "../components/HomePage/Part-2"
 
 export default function Home() {
   return (
-    <div className='flex flex-col justify-center items-center bg-gray-900'>
+    <div className='flex flex-col justify-center items-center bg-amber-50'>
       <HomePagePart1/>
       <HomePagePart2/>
     </div>

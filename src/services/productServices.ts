@@ -4,7 +4,10 @@ export class productServices extends ServiceBase{
     
     static getProducts = async () => {
         const productResponse = await fetch(this.getUrl('/products?limit=190'),{
-             cache:'no-store'
+             cache:"force-cache",
+             next:{
+              revalidate:(60*60)
+             }
         });
         const data = await productResponse.json()
         return data.products

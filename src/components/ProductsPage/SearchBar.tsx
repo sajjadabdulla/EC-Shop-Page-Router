@@ -17,7 +17,7 @@ export default function SearchBar({ prod }: { prod: Product[] }) {
           placeholder="Search products..."
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          className="w-full text-white  md:w-1/2 p-2 border bg-gray-800 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-white"/>
+          className="w-full text-black  md:w-1/2 p-2 border bg-white border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-white"/>
       </div>
 
       {filteredProducts.length > 0 ? (
