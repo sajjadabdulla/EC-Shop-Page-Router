@@ -5,7 +5,7 @@ import { productServices } from "@/services/productServices";
 import ImageContainer from "@/components/ProductDetails/ImageContainer";
 import PrizeSection from "@/components/ProductDetails/PrizeSection";
 import AddToCartButton from "@/components/ProductDetails/AddToCartButton";
-import ScrolinCategoryPage from "@/components/ProductDetails/ScerolingPart";
+import ScrolinCategoryPage from "@/components/ProductDetails/ScrollingPart";
 import GoBackButton from "@/components/ProductDetails/GoBackButton";
 import CommentCard from "@/components/ProductDetails/CommentCard";
 import Head from "next/head";

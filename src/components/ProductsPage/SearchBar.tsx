@@ -10,7 +10,7 @@ export default function SearchBar({ prod }: { prod: Product[] }) {
   );
 
   return (
-    <div className="flex flex-col gap-5 ">
+    <div className="flex flex-col gap-5  ">
       <div className="mb-6 flex justify-center px-5 ">
         <input
           type="text"
@@ -21,7 +21,7 @@ export default function SearchBar({ prod }: { prod: Product[] }) {
       </div>
 
       {filteredProducts.length > 0 ? (
-        <div className="flex flex-wrap -m-4 justify-center">
+        <div className="flex flex-wrap lg:px-10  -m-4 justify-center">
           {filteredProducts.map((prod) => (
             <ProductCard key={prod.id} prod={prod} />
           ))}

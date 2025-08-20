@@ -8,48 +8,45 @@ export default function ProductCard({ prod }: { prod: Product }) {
   const discountPercentage = Math.round(prod.discountPercentage);
 
   return (
-    <div className="lg:w-1/4 md:w-1/2  p-3  w-full flex flex-wrap -m-4 justify-center ">
-      <div className="bg-amber-100 border shadow-lg border-gray-300  p-3 rounded-md overflow-hidden transform transition-transform duration-300 hover:scale-105 max-w-xs cursor-pointer">
-        <a className="block relative h-48 rounded overflow-hidden">
+    <div
+      className=" w-1/2 sm:w-1/2 md:w-1/3 lg:w-1/5   border-gray-300 p-3 rounded-md 
+                    overflow-hidden transform transition-transform duration-300 
+                    hover:scale-105 cursor-pointer flex flex-col h-full"
+    >
+      {/* Image */}
+      <Link href={`/products/${prod.id}`}>
+        <div className="relative aspect-square rounded-md overflow-hidden bg-amber-100">
           <img
-            alt="ecommerce"
-            className="object-fill object-center bg-amber-50 w-full h-full block "
+            alt={prod.title}
+            className="object-contain w-full h-full transition-transform duration-500 hover:scale-110"
             src={prod.thumbnail}
           />
-        </a>
-        <div className="mt-4 h-45 flex flex-col justify-between">
-          <h2 className="text-black title-font  font-medium">{prod.title}</h2>
-          <h3 className="text-gray-500 text-xs tracking-widest title-font mb-1">
+          <span className="absolute top-2 right-2 bg-black text-white text-xs px-2 py-1 rounded-md">
+            -{discountPercentage}%
+          </span>
+        </div>
+
+        {/* Content */}
+        <div className="mt-4 flex flex-col flex-grow gap-2">
+          <h2 className="text-black text-base font-medium truncate">
+            {prod.title}
+          </h2>
+          <h3 className="text-gray-500 text-xs tracking-widest uppercase">
             {prod.category}
           </h3>
-          <div className="flex justify-between">
-            <PrizeSection
-              discountPercentage={discountPercentage}
-              price={prod.price}
-              mainText="text-xl"
-              secText="text-lg"
-            />
-          </div>
-          <p className="mt-1 text-gray-500 ">⭐⭐{prod.rating}%</p>
-          <div className="flex gap-2 justify-between">
-            <Link
-              href={`/products/${prod.id}`}
-              className="bg-amber-300 text-white font-semibold py-2 px-8 rounded-lg 
-                   hover:bg-amber-500 hover:scale-105 hover:shadow-lg 
-                   transition-all duration-300"
-            >
-              Details
-            </Link>
-            <div
-              className="bg-amber-300 text-white font-semibold py-2 px-5 rounded-lg 
-                   hover:bg-amber-500 hover:scale-105 hover:shadow-lg 
-                   transition-all duration-300"
-            >
-              <AddToCartButton key={prod.id} product={prod} />
-            </div>
-          </div>
+
+          <PrizeSection
+            discountPercentage={discountPercentage}
+            price={prod.price}
+            mainText="text-lg "
+            secText="text-sm sm:text-base"
+          />
+
+          <p className="text-gray-500 text-sm">⭐⭐⭐ {prod.rating}%</p>
+
+          {/* Buttons */}
         </div>
-      </div>
+      </Link>
     </div>
   );
 }

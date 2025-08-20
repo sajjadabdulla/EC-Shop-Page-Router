@@ -16,9 +16,7 @@ const PrizeSection = ({ discountPercentage, price, mainText = "", secText = "" }
       <span className={`${secText} line-through text-[var(--foreground-muted)]`}>
         ₹{originalPrice}
       </span>
-      <span className={`${secText} text-emerald-500`}>
-        ({discountPercentage}% off)
-      </span>
+      
     </div>
   );
 };

@@ -6,6 +6,7 @@ import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
 import CartIconWithCount from "../Cart/CartIcon";
 import { usePathname } from "next/navigation";
+import SearchBar from "../ProductsPage/SearchBar";
 
 
 export default function Example() {
@@ -38,6 +39,7 @@ export default function Example() {
             <Image alt="logo" src={Img} className="h-12 w-auto" />
           </Link>
         </div>
+        
         <div className="flex lg:hidden">
           <button
             type="button"
@@ -46,11 +48,10 @@ export default function Example() {
           >
             <span className="sr-only">Open main menu</span>
             <Bars3Icon aria-hidden="true" className="size-9 mr-5" />
-            <div className="relative right-4 top-0 ">
-              <CartIconWithCount />
-            </div>
+            
           </button>
         </div>
+        
         <PopoverGroup className="hidden lg:flex lg:gap-x-12">
            {navLinks.map((link) => (
             <Link

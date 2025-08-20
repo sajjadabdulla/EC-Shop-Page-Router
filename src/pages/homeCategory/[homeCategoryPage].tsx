@@ -10,14 +10,12 @@ interface Props {
   products: Product[];
 }
 
-
-
 export default function homeCategoryPage({ category, products }: Props) {
   return (
     <>
       <Head>
         <title>{category} | EC Shop</title>
-        <meta name="description"  />
+        <meta name="description" />
         <link rel="icon" href="/EC Logo.png" />
       </Head>
 
@@ -40,18 +38,23 @@ export default function homeCategoryPage({ category, products }: Props) {
 
           <div className="flex flex-wrap sm:-m-4 -mx-4 -mb-10 -mt-4">
             {products.map((prod) => (
-              <div key={prod.id} className="p-4 md:w-1/3 sm:mb-0 mb-6">
-                <div className="rounded-lg bg-sky-200 h-64 overflow-hidden">
+              <div
+                key={prod.id}
+                className=" w-1/2 sm:w-1/2 md:w-1/3 lg:w-1/4   border-gray-300 p-3 rounded-md 
+                    overflow-hidden transform transition-transform duration-300 
+                    hover:scale-105 cursor-pointer flex flex-col h-full"
+              >
+                <div className="rounded-lg bg-sky-200  overflow-hidden">
                   <img
                     alt="content"
                     className="object-fill object-center h-full w-full"
                     src={prod.thumbnail}
                   />
                 </div>
-                <h2 className="text-xl font-medium title-font text-gray-600 mt-5">
+                <h2 className="text-xl font-medium title-font text-blck mt-5">
                   {prod.title}
                 </h2>
-                <p className="text-base w-70 leading-relaxed mt-2">
+                <p className="text-base text-gray-700  leading-relaxed mt-2">
                   {prod.description}
                 </p>
                 <Link

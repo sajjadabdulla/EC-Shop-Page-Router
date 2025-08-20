@@ -31,7 +31,12 @@ export default function Part2() {
 
         <div className="flex flex-wrap pt-5 -m-4">
           {products.map((prod) => (
-            <div key={prod.id} className="lg:w-1/3 sm:w-1/2 p-4">
+            <div
+              key={prod.id}
+              className=" w-1/2 sm:w-1/2 md:w-1/3 lg:w-1/4   border-gray-300 p-3 rounded-md 
+                    overflow-hidden transform transition-transform duration-300 
+                    hover:scale-105 cursor-pointer flex flex-col h-full"
+            >
               <Link href={`/homeCategory/${encodeURIComponent(prod.title)}`}>
                 <div className="relative w-full aspect-[4/3] cursor-pointer">
                   <Image
@@ -41,7 +46,7 @@ export default function Part2() {
                     width={800}
                     height={800}
                   />
-                  <div className="px-8 py-10 relative z-10 w-full h-full border-4 border-gray-950 bg-gray-900 opacity-0 hover:opacity-70">
+                  <div className="px-4 py-5 relative z-10 w-full h-full border-4 border-gray-950 bg-gray-900 opacity-0 hover:opacity-70">
                     <p className="leading-relaxed text-white">
                       {prod.discription}
                     </p>
